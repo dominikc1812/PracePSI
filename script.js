@@ -1,0 +1,1 @@
+range.oninput = function() { value.textContent = this.value }
